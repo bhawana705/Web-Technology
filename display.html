@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property</title>
+</head>
+<body>
+    <div>
+        <p>Hello</p>
+        <p>Bhawana</p>
+        <p>Pandey</p>
+        <p>Bhawana</p>
+        <p>Pandey</p>
+        <p>Bhawana</p>
+    </div>
+</body>
+</html>
+<style>
+    div {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    P:first-child{
+        height: 5rem;
+        flex-shrink: 1;
+        background-color: rgb(62, 200, 64);
+    }
+
+    p:nth-child(2){
+        height: 3rem;
+       flex-grow: 2;
+        background-color: orange;
+    }
+
+    p:nth-child(3){
+        height: 3rem;
+        flex-grow: 3;
+        background-color: rgb(177, 233, 8);
+    }
+
+    p:nth-child(4){
+        height: 3rem;
+        flex-grow: 2;
+        background-color: rgb(12, 231, 176);
+    }
+
+    p:nth-child(5){
+        height: 3rem;
+        flex-grow: 1;
+        background-color: rgb(198, 31, 173);
+    }
+    
+    p:last-child{
+        height: 3rem;
+        flex-grow: 2;
+        background-color: rgb(17, 160, 204);
+    }
+</style>
